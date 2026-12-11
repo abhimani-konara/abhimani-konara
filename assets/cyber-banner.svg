@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-label="Dewmi Kavya Abhimani Konara Cyberpunk AI banner">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09091b"/><stop offset=".5" stop-color="#211244"/><stop offset="1" stop-color="#091a2b"/></linearGradient>
+<linearGradient id="neon"><stop stop-color="#a66bff"/><stop offset="1" stop-color="#24e6ef"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#42dbe2" stroke-opacity=".16"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1100" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 255L250 155L415 230L665 72L845 154L1100 48" fill="none" stroke="url(#neon)" stroke-opacity=".45" stroke-width="2">
+<animate attributeName="stroke-opacity" values=".2;.8;.2" dur="5s" repeatCount="indefinite"/>
+</path>
+<circle cx="930" cy="155" r="95" stroke="#2ddde9" stroke-opacity=".6" stroke-width="2" fill="none" stroke-dasharray="14 9">
+<animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 930 155" to="360 930 155" dur="32s" repeatCount="indefinite"/>
+</circle>
+<circle cx="930" cy="155" r="64" stroke="#a76bff" stroke-opacity=".7" stroke-width="2" fill="none" stroke-dasharray="4 10">
+<animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 930 155" to="0 930 155" dur="18s" repeatCount="indefinite"/>
+</circle>
+<circle cx="930" cy="155" r="36" fill="#122b3e" stroke="#32ecf4" stroke-width="3" filter="url(#glow)"/>
+<path d="M918 155h24M930 143v24" stroke="#32ecf4" stroke-width="2"/>
+<text x="64" y="74" fill="#32e6ed" font-family="monospace" font-size="19" letter-spacing="4">WELCOME TO MY DIGITAL WORLD</text>
+<text x="64" y="142" fill="#fff" font-family="Arial,sans-serif" font-size="41" font-weight="bold">DEWMI KAVYA</text>
+<text x="64" y="189" fill="#d1b8ff" font-family="Arial,sans-serif" font-size="32" font-weight="bold">ABHIMANI KONARA</text>
+<rect x="64" y="208" width="580" height="3" rx="1.5" fill="url(#neon)" filter="url(#glow)">
+<animate attributeName="width" values="230;580;230" dur="6s" repeatCount="indefinite"/>
+</rect>
+<text x="64" y="251" fill="#43e9ed" font-size="19" font-family="monospace">AI • COMPUTER VISION • CREATIVE DEVELOPMENT</text>
+<text x="64" y="285" fill="#a2a4bd" font-family="monospace" font-size="14">SYSTEM ONLINE  //  BUILD. EXPERIMENT. EVOLVE.</text>
+</svg>
